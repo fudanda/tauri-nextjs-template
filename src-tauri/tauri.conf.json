@@ -4,9 +4,9 @@
   "version": "0.1.0",
   "identifier": "com.tauri.dev",
   "build": {
-    "beforeDevCommand": "pnpm dev:next",
+    "beforeDevCommand": "npm run dev:next",
     "devUrl": "http://localhost:3000",
-    "beforeBuildCommand": "pnpm build:next",
+    "beforeBuildCommand": "npm run build:next",
     "frontendDist": "../dist"
   },
   "app": {

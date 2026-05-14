@@ -1,0 +1,6 @@
+{
+  "last_turn_at": "2026-05-14T09:44:37.889Z",
+  "turn_count": 5,
+  "last_progress_at": "2026-05-14T09:44:37.889Z",
+  "last_agent_output": "Implemented the VibeVoice path.\n\nWhat changed:\n- Added `any-tts` VibeVoice backend wiring in [src-ta"
+}
